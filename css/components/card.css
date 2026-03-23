@@ -1,0 +1,46 @@
+/* ===== CARD ===== */
+ 
+.card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+  margin-bottom: 24px;
+}
+ 
+.card h2 {
+  color: #222;
+  font-size: 22px;
+  margin: 0 0 12px 0;
+}
+ 
+.card p {
+  color: #555;
+  margin: 0;
+  line-height: 1.7;
+}
+ 
+.card-accent {
+  border-left: 4px solid #E0121A;
+  text-align: left;
+}
+ 
+.card-icon {
+  font-size: 34px;
+  display: block;
+  margin-bottom: 10px;
+}
+ 
+/* Grille 2 colonnes */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+ 
+@media (max-width: 760px) {
+  .card-grid { grid-template-columns: 1fr; }
+  .card { padding: 28px; }
+}
+ 

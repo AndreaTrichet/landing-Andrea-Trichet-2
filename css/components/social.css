@@ -1,0 +1,30 @@
+/* ===== SOCIAL LINKS ===== */
+ 
+.social-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+ 
+.social-links li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #f4f4f4;
+  color: #aaa;
+  font-size: 22px;
+  transition: all 0.3s ease;
+}
+ 
+.social-links li a:hover {
+  background: #E0121A;
+  color: white;
+  transform: translateY(-4px);
+}
+ 
